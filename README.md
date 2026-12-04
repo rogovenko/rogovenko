@@ -1,14 +1,18 @@
 👋 Hi there, I'm Ilya
 <br />
-🤖 JavaScript/Unity developer from Bangkok
+🤖 Unity/JavaScript/AI game developer from Bangkok
 <br />
 🎨 Big lover of arts and culture
 <br />
 👾 Currently develop indie-games
 
+Portfolio: https://librory.org/
+<br />
 Telegram: @rogovenkoilia
 <br />
 LinkedIn: www.linkedin.com/in/rogovenko
+<br />
+Upwork: https://www.upwork.com/freelancers/librory
 <br />
 Email: hello@librory.org
 
